@@ -11,3 +11,5 @@ https://junit.org/junit5/
 https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#java-api
 
 https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html
+
+https://www.cdc.gov/emotional-wellbeing/features/reduce-stress.htm
